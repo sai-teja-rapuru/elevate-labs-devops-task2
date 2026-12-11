@@ -1,0 +1,12 @@
+{
+  "name": "nodejs-jenkins-demo",
+  "version": "1.0.0",
+  "description": "Simple Node.js app for Jenkins CI/CD task",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node test.js"
+  },
+  "author": "Rapuru Sai Teja",
+  "license": "ISC"
+}
